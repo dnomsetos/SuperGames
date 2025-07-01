@@ -1,0 +1,4 @@
+aiogram==3.20.0.post0
+config==0.5.1
+pygame==2.6.1
+
